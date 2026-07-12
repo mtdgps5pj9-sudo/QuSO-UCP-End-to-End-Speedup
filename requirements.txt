@@ -1,0 +1,10 @@
+seaborn
+joblib
+numpy
+scipy
+pandas
+matplotlib
+networkx
+pennylane
+
+jupiter
